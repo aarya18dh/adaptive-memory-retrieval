@@ -1,0 +1,5 @@
+method,measurements,mean_ms,median_ms,std_ms
+semantic,250,126.18,117.71,28.89
+recency,250,132.28,120.16,35.82
+adaptive_recency,250,129.48,119.37,32.23
+combined_adaptive,250,131.14,125.16,25.55

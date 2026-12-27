@@ -1,0 +1,44 @@
+[
+  {
+    "query_id": 1,
+    "query": "Where does the user currently live?",
+    "expected_memory_ids": [2],
+    "category": "current_fact"
+  },
+  {
+    "query_id": 2,
+    "query": "Where does the user work?",
+    "expected_memory_ids": [10],
+    "category": "current_fact"
+  },
+  {
+    "query_id": 3,
+    "query": "When should meetings be scheduled?",
+    "expected_memory_ids": [8],
+    "category": "preference_update"
+  },
+  {
+    "query_id": 4,
+    "query": "What cuisine does the user like?",
+    "expected_memory_ids": [3],
+    "category": "preference"
+  },
+  {
+    "query_id": 5,
+    "query": "What dietary restriction does the user have?",
+    "expected_memory_ids": [4],
+    "category": "preference"
+  },
+  {
+    "query_id": 6,
+    "query": "What does the user like to do on weekends?",
+    "expected_memory_ids": [11],
+    "category": "preference"
+  },
+  {
+    "query_id": 7,
+    "query": "Does the user prefer tea or coffee?",
+    "expected_memory_ids": [12],
+    "category": "preference"
+  }
+]

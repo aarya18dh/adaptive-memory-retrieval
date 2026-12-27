@@ -1,0 +1,110 @@
+[
+  {
+    "content": "The user lives in Boston.",
+    "memory_type": "fact",
+    "created_at": "2026-01-10 10:00:00",
+    "valid_from": "2026-01-10 10:00:00",
+    "valid_until": "2026-07-31 23:59:59",
+    "importance": 0.8,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user moved to Seattle.",
+    "memory_type": "fact",
+    "created_at": "2026-08-01 09:00:00",
+    "valid_from": "2026-08-01 09:00:00",
+    "valid_until": null,
+    "importance": 0.9,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user likes Italian food.",
+    "memory_type": "preference",
+    "created_at": "2026-02-15 12:00:00",
+    "valid_from": "2026-02-15 12:00:00",
+    "valid_until": null,
+    "importance": 0.7,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user is vegetarian.",
+    "memory_type": "preference",
+    "created_at": "2026-08-20 18:00:00",
+    "valid_from": "2026-08-20 18:00:00",
+    "valid_until": null,
+    "importance": 0.9,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user is working from the library today.",
+    "memory_type": "temporary",
+    "created_at": "2026-09-10 08:00:00",
+    "valid_from": "2026-09-10 08:00:00",
+    "valid_until": "2026-09-10 23:59:59",
+    "importance": 0.3,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user prefers morning meetings.",
+    "memory_type": "preference",
+    "created_at": "2026-01-20 09:00:00",
+    "valid_from": "2026-01-20 09:00:00",
+    "valid_until": null,
+    "importance": 0.6,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user usually schedules meetings before noon.",
+    "memory_type": "preference",
+    "created_at": "2026-04-10 11:00:00",
+    "valid_from": "2026-04-10 11:00:00",
+    "valid_until": null,
+    "importance": 0.6,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user currently prefers meetings after 10 AM.",
+    "memory_type": "preference",
+    "created_at": "2026-09-25 10:00:00",
+    "valid_from": "2026-09-25 10:00:00",
+    "valid_until": null,
+    "importance": 0.9,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user works at Company A.",
+    "memory_type": "fact",
+    "created_at": "2025-12-01 09:00:00",
+    "valid_from": "2025-12-01 09:00:00",
+    "valid_until": "2026-06-30 23:59:59",
+    "importance": 0.8,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user started working at Company B.",
+    "memory_type": "fact",
+    "created_at": "2026-07-01 09:00:00",
+    "valid_from": "2026-07-01 09:00:00",
+    "valid_until": null,
+    "importance": 0.9,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user enjoys hiking on weekends.",
+    "memory_type": "preference",
+    "created_at": "2026-03-15 15:00:00",
+    "valid_from": "2026-03-15 15:00:00",
+    "valid_until": null,
+    "importance": 0.5,
+    "confidence": 1.0
+  },
+  {
+    "content": "The user prefers tea over coffee.",
+    "memory_type": "preference",
+    "created_at": "2026-05-05 08:00:00",
+    "valid_from": "2026-05-05 08:00:00",
+    "valid_until": null,
+    "importance": 0.7,
+    "confidence": 1.0
+  }
+]
